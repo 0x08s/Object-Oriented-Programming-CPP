@@ -35,8 +35,9 @@ cout<<"Price = "<<price<<endl;
 
 int main(){
 
-car obj("Sawera",19);
+car obj("sawera",19);
 obj.display();
+
 
 car obj2 = obj;
 
